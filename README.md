@@ -18,7 +18,7 @@ As part of a five-member team, I worked on the development of a cloud-native per
 ### Simulating a train control and monitoring system
 *Bachelor's thesis*
 
-I built a Train Control and Monitoring System (TCMS) simulation in Node-RED to explore how onboard subsystems exchange data and how sensor reporting frequency affects latency.
+A Train Control and Monitoring System (TCMS) was simulated using Node-RED to reproduce the behavior of onboard subsystems, secure communications between components and evaluate the impact of sensor reporting frequency on latency.
 
 - **Subsystem simulation** — Used JavaScript to model sensors and control logic for braking, climate control and doors. Built an operator dashboard with live readings, door controls, visual alerts and audible alarms. Combined schedules stored in PostgreSQL with simulated passenger counts to display upcoming stops and available seats.
 - **Communication and security** — Connected the subsystems through an Eclipse Mosquitto broker and organized MQTT topics by subsystem and sensor. Encrypted MQTT payloads with the Rabbit stream cipher and configured TLS for separate TCP connections using certificates generated with OpenSSL.
