@@ -11,9 +11,9 @@ I'm based in Varese, Italy, and open to early-career opportunities. [Connect wit
 
 As part of a five-member team, I worked on the development of a cloud-native personal finance platform deployed on Kubernetes. My responsibilities included implementing the authentication service and designing the platform’s security architecture.
 
-- **Observability and monitoring** — Centralised metrics, logs and distributed traces with OpenTelemetry and Grafana. Dashboards track service availability, latency and Kafka health, while trace-linked logs make it possible to follow a request across microservices and pinpoint where it failed.
-- **Application-layer protection** — Integrated CrowdSec with Istio to block malicious requests before they reach backend services and detect threats that emerge across multiple requests. For selected threats, the system automatically enforces temporary IP bans, with the duration determined by threat severity and detection confidence.
-- **Security analytics** — Developed a Kafka and Spark pipeline that analyses mirrored API traffic independently of live requests. The pipeline enriches requests with identity, device and network data, then applies supervised and unsupervised machine learning to detect unusual behaviour across request sequences. Findings generate alerts in CrowdSec for review.
+- **Monitoring and observability** — Instrumented Spring Boot microservices with OpenTelemetry and configured Grafana to visualise metrics, logs and distributed traces. This made it possible to follow requests across services and monitor Kafka consumer lag. Linking logs to traces made it easier to pinpoint which service caused a failed or slow request.
+- **API protection** — Integrated CrowdSec with the Istio ingress gateway to inspect incoming API requests and block malicious traffic before it reached the backend services. The system also correlated activity across multiple requests to detect recurring threats and automatically applied temporary IP bans for selected alerts.
+- **Anomaly detection** — Developed a pipeline using Apache Kafka and Apache Spark to analyse API traffic. Applied supervised and unsupervised machine learning techniques to identify unusual patterns in user behaviour. Enriching mirrored requests with identity, device and network data allowed the pipeline to flag suspicious behaviour in CrowdSec without interrupting live requests.
 
 ### Simulating a train control and monitoring system
 *Bachelor's thesis*
