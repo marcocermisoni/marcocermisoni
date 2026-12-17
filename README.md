@@ -24,9 +24,15 @@ To study how reporting frequency affected latency, I varied the interval between
 
 ## Technical skills
 
-| Area | Technologies |
+| Area | Technologies and practices |
 | --- | --- |
-| Languages | Java, Scala, C, C++, SQL |
-| Backend and messaging | Spring Boot, Apache Kafka, MQTT |
-| Data processing and storage | Apache Spark, PostgreSQL, Oracle Database, MongoDB, Redis |
-| Infrastructure and tools | Linux, Git, Kubernetes, Istio, OpenTelemetry, Grafana |
+| **Languages** | Java, Python, Scala, C, C++, SQL |
+| **Backend development** | Spring Boot, Spring WebFlux, Spring Security, FastAPI |
+| **Identity and access** | Auth0, Keycloak, OpenID Connect, JWT, role-based access control |
+| **API security** | CrowdSec, OWASP Core Rule Set, custom WAF rules, intrusion detection and prevention |
+| **Infrastructure and networking** | Linux, Kubernetes, Helm, Istio, Envoy, mutual TLS |
+| **Monitoring and observability** | OpenTelemetry, Grafana, Grafana Alloy, Grafana Tempo, Prometheus exporters |
+| **Messaging and integration** | Apache Kafka, MQTT, Node-RED |
+| **Data processing and ML** | Apache Spark (Structured Streaming, MLlib), feature engineering, anomaly detection |
+| **Databases and storage** | PostgreSQL, Oracle Database, MongoDB, Redis, S3-compatible object storage |
+| **Development and testing tools** | Git, Streamlit, Locust |
