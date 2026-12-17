@@ -11,9 +11,9 @@ I'm based in Varese, Italy, and open to early-career opportunities. [Connect wit
 
 As part of a five-member team, I worked on the development of a cloud-native personal finance platform deployed on Kubernetes. My responsibilities included implementing the authentication service and designing the platform’s security architecture.
 
-- **Observability** — I used OpenTelemetry and Grafana to trace requests across Spring Boot microservices and monitor Kafka traffic.
-- **API protection** — I built a bridge between Istio and CrowdSec to block suspicious requests before they reached backend services.
-- **Anomaly detection** — I built a pipeline with Apache Kafka and Apache Spark to analyse API traffic. On a held-out test set of 340 synthetic incidents, a random forest classifier achieved a **macro F1 score of 0.956**.
+- **Monitoring and observability** — Instrumented Spring Boot microservices with OpenTelemetry and configured Grafana to visualise metrics, logs and distributed traces. This made it possible to follow requests across services and monitor Kafka consumer lag.
+- **API protection** — Integrated CrowdSec with the Istio ingress gateway to inspect incoming API requests and block malicious traffic before it reached the backend services.
+- **Anomaly detection** — Developed a pipeline using Apache Kafka and Apache Spark to analyse API traffic. Applied supervised and unsupervised machine learning techniques to identify unusual patterns in user behaviour.
 
 ### Simulating a train control and monitoring system
 *Bachelor's thesis*
