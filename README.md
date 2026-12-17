@@ -6,7 +6,7 @@ I'm based in Varese, Italy. I enjoy building distributed systems and studying ho
 
 I'm open to early-career opportunities. [Connect with me on LinkedIn](https://www.linkedin.com/in/marco-cermisoni/).
 
-## Selected projects
+## Projects
 
 ### Securing a cloud-native personal finance application
 *Master's thesis*
