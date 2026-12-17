@@ -30,7 +30,7 @@ A Train Control and Monitoring System (TCMS) was simulated using Node-RED to rep
 
 | Area | Technologies and practices |
 | --- | --- |
-| **Languages** | Java, Python, JavaScript, Scala, C, C++, SQL |
+| **Languages** | Java, Python, JavaScript, Scala, C, C++, SQL, R |
 | **Backend development** | Spring Boot, Spring WebFlux, Spring Security, FastAPI |
 | **Identity and access management** | Auth0, Keycloak, OpenID Connect, JWT, role-based access control (RBAC) |
 | **API security** | CrowdSec, OWASP Core Rule Set, custom WAF rules, intrusion detection and prevention |
