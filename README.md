@@ -9,7 +9,7 @@ I'm based in Varese, Italy, and open to early-career opportunities. [Connect wit
 ### Securing a cloud-native personal finance application
 *Master's thesis*
 
-As part of a five-person team, I co-developed the authentication service for a platform running on Kubernetes. I independently designed and implemented three parts of its security architecture.
+I focused on securing the platform our five-person team built on Kubernetes. I contributed to the authentication service and developed three security components.
 
 - **Observability** — I used OpenTelemetry and Grafana to trace requests across Spring Boot microservices and monitor Kafka traffic.
 - **API protection** — I built a bridge between Istio and CrowdSec to block suspicious requests before they reached backend services.
