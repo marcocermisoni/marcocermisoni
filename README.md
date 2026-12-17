@@ -1,10 +1,8 @@
 # Hi, I'm Marco Cermisoni
 
-**MSc in Computer Science** · University of Insubria · 110/110 cum laude
+I graduated from the University of Insubria with an **MSc in Computer Science** (110/110 cum laude).
 
-I'm based in Varese, Italy. I enjoy building distributed systems and studying how they behave. My thesis projects took me from measuring message delays on a simulated train to detecting suspicious API requests in a cloud application.
-
-I'm open to early-career opportunities. [Connect with me on LinkedIn](https://www.linkedin.com/in/marco-cermisoni/).
+I'm based in Varese, Italy, and open to early-career opportunities. [Connect with me on LinkedIn](https://www.linkedin.com/in/marco-cermisoni/).
 
 ## Projects
 
