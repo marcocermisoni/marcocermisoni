@@ -18,21 +18,25 @@ As part of a five-member team, I worked on the development of a cloud-native per
 ### Simulating a train control and monitoring system
 *Bachelor's thesis*
 
-I built a **Node-RED** simulation of a train's onboard systems, including braking, climate control and passenger information. The subsystems exchanged messages over **MQTT**, and an operator dashboard displayed their status in real time.
+I built a Train Control and Monitoring System (TCMS) simulation in Node-RED to explore how onboard subsystems exchange data and how sensor reporting frequency affects latency.
 
-To study how reporting frequency affected latency, I varied the interval between temperature readings from the climate control system and measured message delays in 30- and 60-minute simulations.
+- **Subsystem simulation** — Used JavaScript to model sensors and control logic for braking, climate control and doors. Built an operator dashboard with live readings, door controls, visual alerts and audible alarms. Combined schedules stored in PostgreSQL with simulated passenger counts to display upcoming stops and available seats.
+- **Communication and security** — Connected the subsystems through an Eclipse Mosquitto broker and organized MQTT topics by subsystem and sensor. Encrypted MQTT payloads with the Rabbit stream cipher and configured TLS for separate TCP connections using certificates generated with OpenSSL.
+- **Latency analysis** — Measured the delay between generating a temperature reading and displaying it on the dashboard. Compared latency distributions in Excel across six simulations lasting 30 or 60 minutes, with readings sent every 1, 5 or 10 seconds.
 
 ## Technical skills
 
 | Area | Technologies and practices |
 | --- | --- |
-| **Languages** | Java, Python, Scala, C, C++, SQL |
+| **Languages** | Java, Python, JavaScript, Scala, C, C++, SQL |
 | **Backend development** | Spring Boot, Spring WebFlux, Spring Security, FastAPI |
 | **Identity and access management** | Auth0, Keycloak, OpenID Connect, JWT, Role-based access control (RBAC) |
 | **API security** | CrowdSec, OWASP Core Rule Set, custom WAF rules, intrusion detection and prevention |
-| **Cloud infrastructure and networking** | Linux, Kubernetes, Helm, Istio, Envoy, Mutual TLS (mTLS) |
+| **Cloud infrastructure and networking** | Linux, Kubernetes, Helm, Istio, Envoy, TLS, Mutual TLS (mTLS), OpenSSL |
 | **Monitoring and observability** | OpenTelemetry, Grafana, Grafana Alloy, Grafana Tempo, Prometheus exporters |
-| **Messaging and integration** | Apache Kafka, MQTT, Node-RED |
+| **Messaging and integration** | Apache Kafka, MQTT, Eclipse Mosquitto |
+| **Industrial IoT and simulation** | Node-RED, sensor simulation, control logic, operator dashboards |
 | **Data processing and machine learning** | Apache Spark (Structured Streaming, MLlib), feature engineering, anomaly detection |
 | **Databases and storage** | PostgreSQL, Oracle Database, MongoDB, Redis, S3-compatible object storage |
-| **Development and testing tools** | Git, Streamlit, Locust |
+| **Development tools** | Git, Streamlit |
+| **Testing and performance analysis** | Locust, latency measurement, statistical analysis in Excel |
